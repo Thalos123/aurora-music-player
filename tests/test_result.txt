@@ -1,0 +1,12 @@
+test_button_flags (__main__.TestStateMachine.test_button_flags) ... ok
+test_delete_current (__main__.TestStateMachine.test_delete_current)
+思考题 2：删除正在播放曲目 -> 先停止释放，状态转 STOPPED。 ... ok
+test_idempotent_play (__main__.TestStateMachine.test_idempotent_play)
+思考题 1：播放中再次点击播放，状态保持 PLAYING，不产生重复实例。 ... ok
+test_illegal_transitions (__main__.TestStateMachine.test_illegal_transitions) ... ok
+test_normal_flow (__main__.TestStateMachine.test_normal_flow) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
